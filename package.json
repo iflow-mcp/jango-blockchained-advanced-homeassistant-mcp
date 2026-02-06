@@ -1,5 +1,5 @@
 {
-  "name": "@jango-blockchained/homeassistant-mcp",
+  "name": "@iflow-mcp/jango-blockchained-homeassistant-mcp",
   "version": "1.2.5",
   "description": "Home Assistant Model Context Protocol Server - Control your smart home through AI assistants",
   "icon": "https://raw.githubusercontent.com/jango-blockchained/advanced-homeassistant-mcp/main/public/icon.svg",
@@ -32,7 +32,7 @@
   "main": "dist/index.js",
   "module": "src/smithery-minimal.ts",
   "bin": {
-    "homeassistant-mcp": "bin/npx-entry.cjs"
+    "iflow-mcp_jango-blockchained-homeassistant-mcp": "bin/npx-entry.cjs"
   },
   "scripts": {
     "start": "node dist/index.cjs",
